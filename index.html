@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-bs-theme="light">
+
+<!-- Mirrored from https://agentra-ten-omega.vercel.app/index.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 07:54:45 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Agentra – AI Agents, Chat &amp; CRM Admin Dashboard</title>
+  <meta name="description" content="Agentra is a premium Bootstrap 5 admin dashboard template for AI agents, live chat and CRM.">
+  <meta name="author" content="KPSTechZone07">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <!-- Vendor CSS -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/vendor/aos/aos.css">
+  <!-- Agentra CSS (compiled from src/scss · RTL file is swapped in automatically) -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css" id="agStyle">
+  <!-- Theme init: restores switcher settings before first paint -->
+  <script>(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};var m={"ag-theme":"data-bs-theme","ag-color":"data-ag-color","ag-sidebar":"data-ag-sidebar","ag-sidebar-color":"data-ag-sidebar-color","ag-header":"data-ag-header"};for(var k in m){var v=g(k);if(v)h.setAttribute(m[k],v)}if(g("ag-dir")==="rtl"){h.setAttribute("dir","rtl");document.getElementById("agStyle").href="assets/css/style.rtl.min.css"}})();</script>
+</head>
+<body class="is-loading">
+  <!-- Preloader -->
+  <div class="ag-preloader" id="agPreloader">
+    <div class="ag-preloader__inner">
+      <div class="ag-preloader__core">
+        <div class="ag-preloader__ring"></div>
+        <div class="ag-preloader__ring"></div>
+        <div class="ag-preloader__orb"></div>
+        <span class="ag-preloader__dot"></span><span class="ag-preloader__dot"></span><span class="ag-preloader__dot"></span>
+      </div>
+      <div class="ag-preloader__brand">Agentra</div>
+      <div class="ag-preloader__text">Booting AI agents<span>.</span><span>.</span><span>.</span></div>
+    </div>
+  </div>
+  <!-- Sidebar -->
+  <aside class="ag-sidebar" id="agSidebar">
+    <a href="index.html" class="ag-sidebar__brand">
+      <span class="ag-sidebar__logo"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5l2.4 6.1 6.1 2.4-6.1 2.4L12 19.5l-2.4-6.1L3.5 11l6.1-2.4z" fill="#fff"/><circle cx="19" cy="4.6" r="1.7" fill="#fff" opacity=".75"/><circle cx="5" cy="19.5" r="1.2" fill="#fff" opacity=".55"/></svg></span>
+      <span class="ag-sidebar__brand-text">Agentra<small>AI · Chat · CRM</small></span>
+    </a>
+    <div class="ag-sidebar__body">
+      <div class="ag-sidebar__heading">Main</div><div class="ag-sidebar__heading-mini"></div>
+      <ul class="ag-nav">
+        <li><a href="index.html" class="ag-nav__link active" title="Dashboard"><i class="bi bi-grid-1x2"></i><span class="ag-nav__text">Dashboard</span></a></li>
+        <li><a href="analytics.html" class="ag-nav__link" title="Analytics"><i class="bi bi-bar-chart-line"></i><span class="ag-nav__text">Analytics</span></a></li>
+      </ul>
+      <div class="ag-sidebar__heading">AI Studio</div><div class="ag-sidebar__heading-mini"></div>
+      <ul class="ag-nav">
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-ai-agents" role="button" aria-expanded="false" title="AI Agents">
+            <i class="bi bi-robot"></i><span class="ag-nav__text">AI Agents</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-ai-agents" data-bs-parent="#agSidebar">
+            <li><a href="agents.html" class="">All Agents</a></li>
+            <li><a href="agent-builder.html" class="">Agent Builder</a></li>
+            <li><a href="agent-details.html" class="">Agent Details</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-ai-kit" role="button" aria-expanded="false" title="AI Kit">
+            <i class="bi bi-magic"></i><span class="ag-nav__text">AI Kit</span> <span class="badge bg-accent text-dark">New</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-ai-kit" data-bs-parent="#agSidebar">
+            <li><a href="ai-writer.html" class="">AI Writer</a></li>
+            <li><a href="ai-image.html" class="">Image Generator</a></li>
+            <li><a href="ai-voice.html" class="">Voice Studio</a></li>
+            <li><a href="ai-code.html" class="">Code Assistant</a></li>
+          </ul>
+        </li>
+        <li><a href="playground.html" class="ag-nav__link" title="Playground"><i class="bi bi-stars"></i><span class="ag-nav__text">Playground</span></a></li>
+        <li><a href="knowledge-base.html" class="ag-nav__link" title="Knowledge Base"><i class="bi bi-journal-richtext"></i><span class="ag-nav__text">Knowledge Base</span></a></li>
+        <li><a href="workflows.html" class="ag-nav__link" title="Workflows"><i class="bi bi-diagram-3"></i><span class="ag-nav__text">Workflows</span></a></li>
+      </ul>
+      <div class="ag-sidebar__heading">Apps</div><div class="ag-sidebar__heading-mini"></div>
+      <ul class="ag-nav">
+        <li><a href="chat.html" class="ag-nav__link" title="Live Chat"><i class="bi bi-chat-square-dots"></i><span class="ag-nav__text">Live Chat</span> <span class="badge bg-danger">12</span></a></li>
+        <li><a href="email.html" class="ag-nav__link" title="Email"><i class="bi bi-envelope"></i><span class="ag-nav__text">Email</span> <span class="badge bg-primary">4</span></a></li>
+        <li><a href="calendar.html" class="ag-nav__link" title="Calendar"><i class="bi bi-calendar3"></i><span class="ag-nav__text">Calendar</span></a></li>
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-users" role="button" aria-expanded="false" title="Users">
+            <i class="bi bi-person-badge"></i><span class="ag-nav__text">Users</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-users" data-bs-parent="#agSidebar">
+            <li><a href="users.html" class="">User List</a></li>
+            <li><a href="profile.html" class="">User Profile</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-cms" role="button" aria-expanded="false" title="CMS">
+            <i class="bi bi-file-earmark-richtext"></i><span class="ag-nav__text">CMS</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-cms" data-bs-parent="#agSidebar">
+            <li><a href="cms-posts.html" class="">All Posts</a></li>
+            <li><a href="cms-add-post.html" class="">Add Post</a></li>
+            <li><a href="cms-categories.html" class="">Categories</a></li>
+            <li><a href="cms-media.html" class="">Media Library</a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="ag-sidebar__heading">CRM</div><div class="ag-sidebar__heading-mini"></div>
+      <ul class="ag-nav">
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-contacts" role="button" aria-expanded="false" title="Contacts">
+            <i class="bi bi-people"></i><span class="ag-nav__text">Contacts</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-contacts" data-bs-parent="#agSidebar">
+            <li><a href="contacts.html" class="">Contact List</a></li>
+            <li><a href="contact-details.html" class="">Contact Profile</a></li>
+          </ul>
+        </li>
+        <li><a href="companies.html" class="ag-nav__link" title="Companies"><i class="bi bi-buildings"></i><span class="ag-nav__text">Companies</span></a></li>
+        <li><a href="deals.html" class="ag-nav__link" title="Deals Pipeline"><i class="bi bi-kanban"></i><span class="ag-nav__text">Deals Pipeline</span></a></li>
+      </ul>
+      <div class="ag-sidebar__heading">Components</div><div class="ag-sidebar__heading-mini"></div>
+      <ul class="ag-nav">
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-bootstrap" role="button" aria-expanded="false" title="Bootstrap">
+            <i class="bi bi-globe2"></i><span class="ag-nav__text">Bootstrap</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-bootstrap" data-bs-parent="#agSidebar">
+            <li><a href="ui-accordion.html" class="">Accordion</a></li>
+            <li><a href="ui-alert.html" class="">Alert</a></li>
+            <li><a href="ui-badge.html" class="">Badge</a></li>
+            <li><a href="ui-button.html" class="">Button</a></li>
+            <li><a href="ui-modal.html" class="">Modal</a></li>
+            <li><a href="ui-button-group.html" class="">Button Group</a></li>
+            <li><a href="ui-list-group.html" class="">List Group</a></li>
+            <li><a href="ui-cards.html" class="">Cards</a></li>
+            <li><a href="ui-carousel.html" class="">Carousel</a></li>
+            <li><a href="ui-dropdown.html" class="">Dropdown</a></li>
+            <li><a href="ui-popover.html" class="">Popover</a></li>
+            <li><a href="ui-progress.html" class="">Progressbar</a></li>
+            <li><a href="ui-tabs.html" class="">Tab</a></li>
+            <li><a href="ui-typography.html" class="">Typography</a></li>
+            <li><a href="ui-pagination.html" class="">Pagination</a></li>
+            <li><a href="ui-grid.html" class="">Grid</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-charts" role="button" aria-expanded="false" title="Charts">
+            <i class="bi bi-graph-up-arrow"></i><span class="ag-nav__text">Charts</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-charts" data-bs-parent="#agSidebar">
+            <li><a href="chart-apex.html" class="">Apex Chart</a></li>
+            <li><a href="chart-flot.html" class="">Flot</a></li>
+            <li><a href="chart-morris.html" class="">Morris</a></li>
+            <li><a href="chart-chartjs.html" class="">Chartjs</a></li>
+            <li><a href="chart-chartist.html" class="">Chartist</a></li>
+            <li><a href="chart-sparkline.html" class="">Sparkline</a></li>
+            <li><a href="chart-peity.html" class="">Peity</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-forms" role="button" aria-expanded="false" title="Forms">
+            <i class="bi bi-ui-checks-grid"></i><span class="ag-nav__text">Forms</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-forms" data-bs-parent="#agSidebar">
+            <li><a href="form-elements.html" class="">Form Elements</a></li>
+            <li><a href="form-wizard.html" class="">Wizard</a></li>
+            <li><a href="form-editor.html" class="">CkEditor</a></li>
+            <li><a href="form-pickers.html" class="">Pickers</a></li>
+            <li><a href="form-validation.html" class="">Form Validate</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-table" role="button" aria-expanded="false" title="Table">
+            <i class="bi bi-table"></i><span class="ag-nav__text">Table</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-table" data-bs-parent="#agSidebar">
+            <li><a href="table-bootstrap.html" class="">Bootstrap</a></li>
+            <li><a href="table-datatable.html" class="">Datatable</a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="ag-sidebar__heading">Account</div><div class="ag-sidebar__heading-mini"></div>
+      <ul class="ag-nav">
+        <li><a href="integrations.html" class="ag-nav__link" title="Integrations"><i class="bi bi-plug"></i><span class="ag-nav__text">Integrations</span></a></li>
+        <li><a href="pricing.html" class="ag-nav__link" title="Billing & Plans"><i class="bi bi-credit-card-2-front"></i><span class="ag-nav__text">Billing & Plans</span></a></li>
+        <li><a href="settings.html" class="ag-nav__link" title="Settings"><i class="bi bi-gear"></i><span class="ag-nav__text">Settings</span></a></li>
+      </ul>
+      <div class="ag-sidebar__heading">Pages</div><div class="ag-sidebar__heading-mini"></div>
+      <ul class="ag-nav">
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-authentication" role="button" aria-expanded="false" title="Authentication">
+            <i class="bi bi-shield-lock"></i><span class="ag-nav__text">Authentication</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-authentication" data-bs-parent="#agSidebar">
+            <li><a href="login.html" class="">Sign In</a></li>
+            <li><a href="register.html" class="">Sign Up</a></li>
+            <li><a href="forgot-password.html" class="">Forgot Password</a></li>
+            <li><a href="two-step.html" class="">Two-Step Verify</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="ag-nav__link " data-bs-toggle="collapse" href="#nav-error-pages" role="button" aria-expanded="false" title="Error Pages">
+            <i class="bi bi-exclamation-octagon"></i><span class="ag-nav__text">Error Pages</span><i class="bi bi-chevron-right ag-nav__arrow"></i>
+          </a>
+          <ul class="ag-nav__sub collapse" id="nav-error-pages" data-bs-parent="#agSidebar">
+            <li><a href="404.html" class="">404 Not Found</a></li>
+            <li><a href="500.html" class="">500 Server Error</a></li>
+            <li><a href="coming-soon.html" class="">Coming Soon</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="ag-sidebar__footer">
+      <div class="ag-sidebar-promo">
+        <div class="d-flex align-items-center gap-2 mb-2"><i class="bi bi-lightning-charge-fill text-warning"></i><strong class="small">Upgrade to Scale</strong></div>
+        <p>Unlock 50 agents, GPT-class reasoning &amp; unlimited workflows.</p>
+        <div class="progress mb-2" style="height:6px"><div class="progress-bar progress-bar-gradient" data-ag-progress="72" style="width:0"></div></div>
+        <div class="d-flex justify-content-between small mb-3 ag-sidebar-promo__meta"><span>72k / 100k credits</span><span>72%</span></div>
+        <a href="pricing.html" class="btn btn-gradient btn-sm w-100">Upgrade Plan</a>
+      </div>
+    </div>
+  </aside>
+  <div class="ag-backdrop" data-ag-sidebar-close></div>
+
+  <div class="ag-main">
+    <!-- Header -->
+    <header class="ag-header">
+      <button class="ag-icon-btn" type="button" data-ag-sidebar-toggle aria-label="Toggle sidebar"><i class="bi bi-text-indent-left"></i></button>
+      <div class="ag-header__search d-none d-md-block">
+        <i class="bi bi-search"></i>
+        <input type="search" class="form-control" placeholder="Search agents, contacts, chats…" data-bs-toggle="modal" data-bs-target="#agCommand" readonly>
+        <kbd>Ctrl K</kbd>
+      </div>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <button class="ag-icon-btn d-md-none" data-bs-toggle="modal" data-bs-target="#agCommand" aria-label="Search"><i class="bi bi-search"></i></button>
+        <a href="agent-builder.html" class="btn btn-gradient d-none d-lg-inline-flex"><i class="bi bi-plus-lg"></i> New Agent</a>
+        <button class="ag-icon-btn ag-theme-toggle" type="button" data-ag-theme-toggle aria-label="Toggle theme"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+        <div class="dropdown d-none d-sm-block">
+          <button class="ag-icon-btn" data-bs-toggle="dropdown" aria-label="Messages"><i class="bi bi-chat-dots"></i></button>
+          <div class="dropdown-menu dropdown-menu-end ag-dropdown-lg">
+            <div class="ag-dropdown-lg__head"><h6 class="mb-0">Messages</h6><span class="badge badge-soft-primary">5 new</span></div>
+            <div class="ag-dropdown-lg__body">
+              <a href="chat.html" class="ag-notify unread"><span class="avatar avatar-sm av-3">SM</span><div class="min-w-0"><p><strong>Sofia Martinez</strong> · Can I upgrade mid-cycle?</p><small>2 min ago · WhatsApp</small></div></a>
+              <a href="chat.html" class="ag-notify unread"><span class="avatar avatar-sm av-4">DK</span><div class="min-w-0"><p><strong>Daniel Kim</strong> · The API key isn't working</p><small>14 min ago · Web chat</small></div></a>
+              <a href="chat.html" class="ag-notify"><span class="avatar avatar-sm av-6">AO</span><div class="min-w-0"><p><strong>Amara Okafor</strong> · Thanks, that solved it!</p><small>1 hr ago · Email</small></div></a>
+            </div>
+            <a href="chat.html" class="ag-dropdown-lg__foot">Open Inbox <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="ag-icon-btn" data-bs-toggle="dropdown" aria-label="Notifications"><i class="bi bi-bell"></i><span class="ag-dot"></span></button>
+          <div class="dropdown-menu dropdown-menu-end ag-dropdown-lg">
+            <div class="ag-dropdown-lg__head"><h6 class="mb-0">Notifications</h6><a href="#" class="small fw-semibold" data-ag-mark-read>Mark all read</a></div>
+            <div class="ag-dropdown-lg__body">
+              <a href="agent-details.html" class="ag-notify unread"><span class="ag-bot ag-bot-sm bg-gradient-ag"><i class="bi bi-robot"></i></span><div><p><strong>Nova Support</strong> resolved 128 chats automatically today</p><small>Just now</small></div></a>
+              <a href="deals.html" class="ag-notify unread"><span class="ag-bot ag-bot-sm" style="background:#12b981"><i class="bi bi-trophy"></i></span><div><p>Deal <strong>Helix Labs – Enterprise</strong> moved to Won ($48,000)</p><small>25 min ago</small></div></a>
+              <a href="knowledge-base.html" class="ag-notify"><span class="ag-bot ag-bot-sm" style="background:#3b82f6"><i class="bi bi-database-check"></i></span><div><p>Knowledge base re-indexed · 1,284 chunks</p><small>2 hrs ago</small></div></a>
+              <a href="integrations.html" class="ag-notify"><span class="ag-bot ag-bot-sm" style="background:#f5a524"><i class="bi bi-exclamation-triangle"></i></span><div><p>Slack token expires in 3 days</p><small>Yesterday</small></div></a>
+            </div>
+            <a href="#" class="ag-dropdown-lg__foot">View all notifications</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="ag-user-btn" data-bs-toggle="dropdown">
+            <span class="avatar avatar-sm av-1">AR<span class="status online"></span></span>
+            <span class="ag-user-btn__meta d-none d-lg-block"><strong class="d-block small">Aria Rhodes</strong><small>Workspace Admin</small></span>
+            <i class="bi bi-chevron-down small text-muted d-none d-lg-inline"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end" style="min-width:220px">
+            <li class="px-3 py-2"><strong class="d-block">Aria Rhodes</strong><small class="text-muted">aria@agentra.io</small></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="profile.html"><i class="bi bi-person"></i> My Profile</a></li>
+            <li><a class="dropdown-item" href="settings.html"><i class="bi bi-gear"></i> Settings</a></li>
+            <li><a class="dropdown-item" href="pricing.html"><i class="bi bi-credit-card"></i> Billing <span class="badge badge-soft-primary ms-auto">Pro</span></a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-danger" href="login.html"><i class="bi bi-box-arrow-right text-danger"></i> Sign Out</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main class="ag-content">
+      <div class="ag-page-head" data-aos="fade-down">
+        <div>
+          <h1>AI Command Center</h1>
+          <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house-door"></i></a></li><li class="breadcrumb-item active" aria-current="page">Dashboard</li></ol></nav>
+        </div>
+        <div class="d-flex flex-wrap gap-2"><button class="btn btn-light-subtle"><i class="bi bi-calendar3"></i> Last 7 days</button><button class="btn btn-primary" data-ag-toast="Report exported successfully" data-ag-toast-icon="bi-download"><i class="bi bi-download"></i> Export</button></div>
+      </div>
+
+      <div class="row g-4 mb-4">
+        <div class="col-xl-8" data-aos="fade-up">
+          <div class="card ag-hero-card h-100">
+            <div class="ag-hero-card__grid"></div>
+            <div class="card-body p-4 p-lg-5 position-relative">
+              <div class="row align-items-center g-4">
+                <div class="col-md-8">
+                  <span class="badge bg-white bg-opacity-25 text-white mb-3"><i class="bi bi-stars"></i> AI Daily Brief</span>
+                  <h2 class="fw-800 mb-2">Good evening, Aria <span class="ag-float d-inline-block">👋</span></h2>
+                  <p class="mb-4">Your agents handled <strong class="text-white">2,846 conversations</strong> today and automated <strong class="text-white">87%</strong> of them. 14 hot leads are waiting for a human follow-up.</p>
+                  <div class="d-flex flex-wrap gap-2">
+                    <a href="deals.html" class="btn btn-light"><i class="bi bi-fire"></i> Review hot leads</a>
+                    <a href="playground.html" class="btn btn-outline-light"><i class="bi bi-stars"></i> Ask Agentra AI</a>
+                  </div>
+                </div>
+                <div class="col-md-4 d-none d-md-block">
+                  <div class="ag-orb"><div class="ag-orb__ring"></div><div class="ag-orb__ring"></div><div class="ag-orb__core"></div></div>
+                </div>
+              </div>
+              <div class="row g-3 mt-2">
+                <div class="col-4"><div class="small text-white-50">Saved hours</div><div class="fs-4 fw-bold text-white"><span data-ag-counter="412">0</span>h</div></div>
+                <div class="col-4"><div class="small text-white-50">Cost per chat</div><div class="fs-4 fw-bold text-white">$0.<span data-ag-counter="18">0</span></div></div>
+                <div class="col-4"><div class="small text-white-50">Active agents</div><div class="fs-4 fw-bold text-white"><span data-ag-counter="6">0</span>/8</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card h-100">
+            <div class="card-header"><div><h5 class="card-title">AI Credit Usage</h5><div class="card-subtitle">Resets in 9 days</div></div>
+              <div class="dropdown"><button class="btn btn-icon btn-sm btn-light-subtle" data-bs-toggle="dropdown"><i class="bi bi-three-dots"></i></button><ul class="dropdown-menu dropdown-menu-end"><li><a class="dropdown-item" href="pricing.html"><i class="bi bi-arrow-up-circle"></i> Upgrade</a></li><li><a class="dropdown-item" href="analytics.html"><i class="bi bi-graph-up"></i> Usage report</a></li></ul></div>
+            </div>
+            <div class="card-body">
+              <div id="chartCredits"></div>
+              <div class="row text-center g-2 mt-1">
+                <div class="col-4"><div class="p-2 rounded-3 bg-surface-2"><div class="fs-xs text-muted">Chat</div><strong>48k</strong></div></div>
+                <div class="col-4"><div class="p-2 rounded-3 bg-surface-2"><div class="fs-xs text-muted">Voice</div><strong>14k</strong></div></div>
+                <div class="col-4"><div class="p-2 rounded-3 bg-surface-2"><div class="fs-xs text-muted">Workflows</div><strong>10k</strong></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mb-4">
+        <div class="col-sm-6 col-xxl-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="card ag-stat card-hover card-glow h-100">
+            <div class="card-body pb-0">
+              <div class="d-flex align-items-start justify-content-between mb-3">
+                <div>
+                  <div class="ag-stat__label mb-1">Total Conversations</div>
+                  <div class="ag-stat__value"><span data-ag-counter="18240">0</span></div>
+                </div>
+                <span class="ag-stat__icon bg-soft-primary text-soft-primary"><i class="bi bi-chat-square-text"></i></span>
+              </div>
+              <div class="d-flex align-items-center gap-2"><span class="ag-stat__trend up"><i class="bi bi-arrow-up-right"></i>12.4%</span><span class="fs-xs text-muted">vs last week</span></div>
+              <div class="ag-stat__spark" id="sparkConv"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-xxl-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="card ag-stat card-hover card-glow h-100">
+            <div class="card-body pb-0">
+              <div class="d-flex align-items-start justify-content-between mb-3">
+                <div>
+                  <div class="ag-stat__label mb-1">AI Resolution Rate</div>
+                  <div class="ag-stat__value"><span data-ag-counter="87">0</span>%</div>
+                </div>
+                <span class="ag-stat__icon bg-soft-accent text-soft-accent"><i class="bi bi-robot"></i></span>
+              </div>
+              <div class="d-flex align-items-center gap-2"><span class="ag-stat__trend up"><i class="bi bi-arrow-up-right"></i>4.1%</span><span class="fs-xs text-muted">vs last week</span></div>
+              <div class="ag-stat__spark" id="sparkRes"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-xxl-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="card ag-stat card-hover card-glow h-100">
+            <div class="card-body pb-0">
+              <div class="d-flex align-items-start justify-content-between mb-3">
+                <div>
+                  <div class="ag-stat__label mb-1">Avg. First Response</div>
+                  <div class="ag-stat__value"><span data-ag-counter="3">0</span>.2s</div>
+                </div>
+                <span class="ag-stat__icon bg-soft-warning text-soft-warning"><i class="bi bi-lightning-charge"></i></span>
+              </div>
+              <div class="d-flex align-items-center gap-2"><span class="ag-stat__trend up"><i class="bi bi-arrow-up-right"></i>0.8s</span><span class="fs-xs text-muted">vs last week</span></div>
+              <div class="ag-stat__spark" id="sparkResp"></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-xxl-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="card ag-stat card-hover card-glow h-100">
+            <div class="card-body pb-0">
+              <div class="d-flex align-items-start justify-content-between mb-3">
+                <div>
+                  <div class="ag-stat__label mb-1">Pipeline Value</div>
+                  <div class="ag-stat__value">$<span data-ag-counter="684">0</span>k</div>
+                </div>
+                <span class="ag-stat__icon bg-soft-success text-soft-success"><i class="bi bi-currency-dollar"></i></span>
+              </div>
+              <div class="d-flex align-items-center gap-2"><span class="ag-stat__trend down"><i class="bi bi-arrow-down-right"></i>2.3%</span><span class="fs-xs text-muted">vs last week</span></div>
+              <div class="ag-stat__spark" id="sparkPipe"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mb-4">
+        <div class="col-xl-8" data-aos="fade-up">
+          <div class="card h-100">
+            <div class="card-header">
+              <div><h5 class="card-title">Conversation Volume</h5><div class="card-subtitle">AI-handled vs. human-handled conversations</div></div>
+              <ul class="nav nav-pills-soft" data-ag-chart-range="chartVolume">
+                <li class="nav-item"><button class="nav-link" data-range="7">7D</button></li>
+                <li class="nav-item"><button class="nav-link active" data-range="30">30D</button></li>
+                <li class="nav-item"><button class="nav-link" data-range="90">90D</button></li>
+              </ul>
+            </div>
+            <div class="card-body"><div id="chartVolume"></div></div>
+          </div>
+        </div>
+        <div class="col-xl-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card h-100">
+            <div class="card-header"><div><h5 class="card-title">Channels</h5><div class="card-subtitle">Where conversations start</div></div></div>
+            <div class="card-body">
+              <div id="chartChannels"></div>
+              <div class="mt-3">
+                <div class="ag-list-item"><span class="ag-bot ag-bot-sm" style="background:#5b4bff"><i class="bi bi-globe2"></i></span><div class="flex-grow-1">Web Widget</div><strong>42%</strong></div>
+                <div class="ag-list-item"><span class="ag-bot ag-bot-sm" style="background:#22c55e"><i class="bi bi-whatsapp"></i></span><div class="flex-grow-1">WhatsApp</div><strong>28%</strong></div>
+                <div class="ag-list-item"><span class="ag-bot ag-bot-sm" style="background:#f5a524"><i class="bi bi-envelope"></i></span><div class="flex-grow-1">Email</div><strong>18%</strong></div>
+                <div class="ag-list-item"><span class="ag-bot ag-bot-sm" style="background:#14d6c4"><i class="bi bi-telephone"></i></span><div class="flex-grow-1">Voice</div><strong>12%</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mb-4">
+        <div class="col-xl-7" data-aos="fade-up">
+          <div class="card h-100">
+            <div class="card-header"><div><h5 class="card-title">Top Performing Agents</h5><div class="card-subtitle">Ranked by conversations this month</div></div><a href="agents.html" class="btn btn-sm btn-soft-primary">View all</a></div>
+            <div class="card-body">
+              <div class="table-responsive">
+                <table class="table table-hover">
+                  <thead><tr><th>Agent</th><th>Model</th><th>Chats</th><th>Resolution</th><th>Status</th></tr></thead>
+                  <tbody>
+                  <tr>
+                    <td><div class="d-flex align-items-center gap-3"><span class="ag-bot ag-bot-sm" style="background:linear-gradient(135deg,#5b4bff,#8b5cf6)"><i class="bi bi-headset"></i></span><div class="text-nowrap"><a href="agent-details.html" class="fw-bold text-heading">Nova Support</a><div class="fs-xs text-muted">Customer Support</div></div></div></td>
+                    <td><span class="badge badge-soft-primary font-mono">Agentra-4o</span></td>
+                    <td class="fw-semibold">12,480</td>
+                    <td style="min-width:140px"><div class="d-flex align-items-center gap-2"><div class="progress flex-grow-1"><div class="progress-bar progress-bar-gradient" data-ag-progress="91" style="width:0"></div></div><span class="fs-xs fw-bold">91%</span></div></td>
+                    <td><span class="badge badge-soft-success badge-dot live">Live</span></td>
+                  </tr>
+                  <tr>
+                    <td><div class="d-flex align-items-center gap-3"><span class="ag-bot ag-bot-sm" style="background:linear-gradient(135deg,#0ea5a0,#14d6c4)"><i class="bi bi-graph-up-arrow"></i></span><div class="text-nowrap"><a href="agent-details.html" class="fw-bold text-heading">Atlas Sales</a><div class="fs-xs text-muted">Lead Qualification</div></div></div></td>
+                    <td><span class="badge badge-soft-primary font-mono">Agentra-4o</span></td>
+                    <td class="fw-semibold">6,215</td>
+                    <td style="min-width:140px"><div class="d-flex align-items-center gap-2"><div class="progress flex-grow-1"><div class="progress-bar progress-bar-gradient" data-ag-progress="84" style="width:0"></div></div><span class="fs-xs fw-bold">84%</span></div></td>
+                    <td><span class="badge badge-soft-success badge-dot live">Live</span></td>
+                  </tr>
+                  <tr>
+                    <td><div class="d-flex align-items-center gap-3"><span class="ag-bot ag-bot-sm" style="background:linear-gradient(135deg,#2563eb,#38bdf8)"><i class="bi bi-rocket-takeoff"></i></span><div class="text-nowrap"><a href="agent-details.html" class="fw-bold text-heading">Echo Onboard</a><div class="fs-xs text-muted">User Onboarding</div></div></div></td>
+                    <td><span class="badge badge-soft-primary font-mono">Agentra-mini</span></td>
+                    <td class="fw-semibold">3,902</td>
+                    <td style="min-width:140px"><div class="d-flex align-items-center gap-2"><div class="progress flex-grow-1"><div class="progress-bar progress-bar-gradient" data-ag-progress="88" style="width:0"></div></div><span class="fs-xs fw-bold">88%</span></div></td>
+                    <td><span class="badge badge-soft-success badge-dot live">Live</span></td>
+                  </tr>
+                  <tr>
+                    <td><div class="d-flex align-items-center gap-3"><span class="ag-bot ag-bot-sm" style="background:linear-gradient(135deg,#f59e0b,#fb923c)"><i class="bi bi-calendar-check"></i></span><div class="text-nowrap"><a href="agent-details.html" class="fw-bold text-heading">Iris Booking</a><div class="fs-xs text-muted">Appointment Scheduler</div></div></div></td>
+                    <td><span class="badge badge-soft-primary font-mono">Agentra-mini</span></td>
+                    <td class="fw-semibold">2,140</td>
+                    <td style="min-width:140px"><div class="d-flex align-items-center gap-2"><div class="progress flex-grow-1"><div class="progress-bar progress-bar-gradient" data-ag-progress="93" style="width:0"></div></div><span class="fs-xs fw-bold">93%</span></div></td>
+                    <td><span class="badge badge-soft-warning badge-dot">Paused</span></td>
+                  </tr>
+                  <tr>
+                    <td><div class="d-flex align-items-center gap-3"><span class="ag-bot ag-bot-sm" style="background:linear-gradient(135deg,#10b981,#84cc16)"><i class="bi bi-receipt"></i></span><div class="text-nowrap"><a href="agent-details.html" class="fw-bold text-heading">Sage Billing</a><div class="fs-xs text-muted">Billing & Refunds</div></div></div></td>
+                    <td><span class="badge badge-soft-primary font-mono">Agentra-4o</span></td>
+                    <td class="fw-semibold">1,876</td>
+                    <td style="min-width:140px"><div class="d-flex align-items-center gap-2"><div class="progress flex-grow-1"><div class="progress-bar progress-bar-gradient" data-ag-progress="79" style="width:0"></div></div><span class="fs-xs fw-bold">79%</span></div></td>
+                    <td><span class="badge badge-soft-success badge-dot live">Live</span></td>
+                  </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-5" data-aos="fade-up" data-aos-delay="100">
+          <div class="card h-100">
+            <div class="card-header"><div><h5 class="card-title">Live Activity <span class="ag-live-pulse ms-1"></span></h5><div class="card-subtitle">Real-time events across your workspace</div></div></div>
+            <div class="card-body scroll-y" style="max-height:400px">
+              <ul class="ag-timeline" data-ag-live-feed>
+                <li><span class="ag-timeline__icon bg-soft-primary text-soft-primary"><i class="bi bi-robot"></i></span><p class="mb-0 small"><strong>Nova Support</strong> resolved a refund request for <a href="contact-details.html">Grace Liu</a></p><small class="text-muted">just now</small></li>
+                <li><span class="ag-timeline__icon bg-soft-success text-soft-success"><i class="bi bi-trophy"></i></span><p class="mb-0 small">Deal <strong>NimbusPay · Expansion</strong> marked as won</p><small class="text-muted">8 min ago · $36,000</small></li>
+                <li><span class="ag-timeline__icon bg-soft-warning text-soft-warning"><i class="bi bi-person-raised-hand"></i></span><p class="mb-0 small"><strong>Atlas Sales</strong> handed off <a href="chat.html">Daniel Kim</a> to a human</p><small class="text-muted">14 min ago · intent: pricing</small></li>
+                <li><span class="ag-timeline__icon bg-soft-info text-soft-info"><i class="bi bi-file-earmark-arrow-up"></i></span><p class="mb-0 small">Marcus uploaded <strong>refund-policy-v3.pdf</strong> to knowledge base</p><small class="text-muted">42 min ago</small></li>
+                <li><span class="ag-timeline__icon bg-soft-danger text-soft-danger"><i class="bi bi-emoji-frown"></i></span><p class="mb-0 small">Negative sentiment detected in chat with <strong>Noah Becker</strong></p><small class="text-muted">1 hr ago · auto-escalated</small></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6 col-xl-4" data-aos="fade-up">
+          <div class="card h-100">
+            <div class="card-header"><div><h5 class="card-title">Sales Funnel</h5><div class="card-subtitle">AI-qualified leads this month</div></div></div>
+            <div class="card-body"><div id="chartFunnel"></div></div>
+          </div>
+        </div>
+        <div class="col-lg-6 col-xl-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card h-100">
+            <div class="card-header"><div><h5 class="card-title">Customer Sentiment</h5><div class="card-subtitle">Analysed across 18,240 chats</div></div></div>
+            <div class="card-body">
+              <div class="d-flex align-items-end gap-2 mb-3"><span class="display-6 fw-bold text-heading">4.7</span><span class="text-warning mb-2"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span><span class="text-muted small mb-2 ms-auto">CSAT</span></div>
+              <div class="ag-sentiment mb-3"><span style="width:68%;background:#12b981"></span><span style="width:22%;background:#f5a524"></span><span style="width:10%;background:#f43f5e"></span></div>
+              <div class="d-flex justify-content-between small mb-4"><span><i class="bi bi-circle-fill text-success fs-xs"></i> Positive 68%</span><span><i class="bi bi-circle-fill text-warning fs-xs"></i> Neutral 22%</span><span><i class="bi bi-circle-fill text-danger fs-xs"></i> Negative 10%</span></div>
+              <h6 class="fs-sm text-muted text-uppercase ls-wide mb-3">Top intents</h6>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge badge-soft-primary">Pricing 24%</span><span class="badge badge-soft-accent">Order status 19%</span><span class="badge badge-soft-info">Integrations 15%</span><span class="badge badge-soft-warning">Refunds 11%</span><span class="badge badge-soft-success">Onboarding 9%</span><span class="badge badge-soft-danger">Bug report 6%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card h-100">
+            <div class="card-header"><div><h5 class="card-title">Hot Leads</h5><div class="card-subtitle">Scored by Atlas Sales</div></div><a href="contacts.html" class="small fw-semibold">See all</a></div>
+            <div class="card-body pt-2">
+              <div class="ag-list-item"><span class="avatar av-4">DK</span><div class="flex-grow-1 min-w-0"><a href="contact-details.html" class="fw-bold text-heading d-block">Daniel Kim</a><small class="text-muted">Helix Labs · Enterprise</small></div><span class="badge badge-soft-danger"><i class="bi bi-fire"></i> 87</span></div>
+              <div class="ag-list-item"><span class="avatar av-7">HS</span><div class="flex-grow-1 min-w-0"><a href="contact-details.html" class="fw-bold text-heading d-block">Hana Sato</a><small class="text-muted">Kumo Systems · Scale</small></div><span class="badge badge-soft-danger"><i class="bi bi-fire"></i> 81</span></div>
+              <div class="ag-list-item"><span class="avatar av-3">ZA</span><div class="flex-grow-1 min-w-0"><a href="contact-details.html" class="fw-bold text-heading d-block">Zara Ahmed</a><small class="text-muted">Lumen Health · Enterprise</small></div><span class="badge badge-soft-warning">73</span></div>
+              <div class="ag-list-item"><span class="avatar av-1">LO</span><div class="flex-grow-1 min-w-0"><a href="contact-details.html" class="fw-bold text-heading d-block">Liam O'Connor</a><small class="text-muted">QuantaFlow · Growth</small></div><span class="badge badge-soft-warning">64</span></div>
+              <div class="ag-list-item"><span class="avatar av-4">EB</span><div class="flex-grow-1 min-w-0"><a href="contact-details.html" class="fw-bold text-heading d-block">Ethan Brooks</a><small class="text-muted">Stackforge · Scale</small></div><span class="badge badge-soft-info">58</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="ag-footer">
+      <span>&copy; <span data-ag-year>2026</span> Agentra. Crafted by <a href="#">KPSTechZone07</a>.</span>
+      <span class="d-flex gap-3"><a href="documentation/index.html">Docs</a><a href="#">Support</a><a href="#">Changelog</a></span>
+    </footer>
+  </div>
+
+  <!-- Command palette -->
+  <div class="modal fade ag-command" id="agCommand" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="position-relative border-bottom"><i class="bi bi-search ag-command__icon"></i><input type="text" class="form-control" placeholder="Type a command or search…" data-ag-command-input></div>
+        <div class="ag-command__list py-2" data-ag-command-list>
+          <div class="px-4 pt-2 pb-1 fs-xs text-muted fw-bold text-uppercase ls-wide">Quick actions</div>
+          <a href="agent-builder.html"><i class="bi bi-robot"></i> Create a new AI agent <kbd class="ag-kbd ms-auto">N</kbd></a>
+          <a href="playground.html"><i class="bi bi-stars"></i> Open prompt playground</a>
+          <a href="chat.html"><i class="bi bi-chat-square-dots"></i> Go to live chat inbox</a>
+          <a href="deals.html"><i class="bi bi-kanban"></i> View deals pipeline</a>
+          <a href="contacts.html"><i class="bi bi-people"></i> Search contacts</a>
+          <a href="knowledge-base.html"><i class="bi bi-cloud-upload"></i> Upload knowledge sources</a>
+          <a href="settings.html"><i class="bi bi-gear"></i> Workspace settings</a>
+        </div>
+        <div class="border-top px-4 py-2 fs-xs text-muted d-flex gap-3"><span><kbd class="ag-kbd">↑↓</kbd> navigate</span><span><kbd class="ag-kbd">Enter</kbd> open</span><span><kbd class="ag-kbd">Esc</kbd> close</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Theme customizer -->
+  <button class="ag-customizer-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#agCustomizer" aria-label="Customize"><i class="bi bi-gear"></i></button>
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="agCustomizer" style="width:340px">
+    <div class="offcanvas-header border-bottom">
+      <div><h5 class="offcanvas-title mb-0">Theme Customizer</h5><small class="text-muted">Changes are saved automatically</small></div>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <h6 class="fs-sm text-uppercase text-muted ls-wide mb-3">Color Mode</h6>
+      <div class="ag-option-grid mb-4">
+        <input type="radio" name="agMode" id="agModeLight" value="light" data-ag-mode><label for="agModeLight"><i class="bi bi-sun"></i>Light</label>
+        <input type="radio" name="agMode" id="agModeDark" value="dark" data-ag-mode><label for="agModeDark"><i class="bi bi-moon-stars"></i>Dark</label>
+      </div>
+      <h6 class="fs-sm text-uppercase text-muted ls-wide mb-3">Primary Color</h6>
+      <div class="ag-swatches mb-4">
+        <button type="button" data-ag-color="" style="background:linear-gradient(135deg,#5b4bff,#14d6c4)" aria-label="Violet"></button>
+        <button type="button" data-ag-color="blue" style="background:linear-gradient(135deg,#2563eb,#38bdf8)" aria-label="Blue"></button>
+        <button type="button" data-ag-color="teal" style="background:linear-gradient(135deg,#0ea5a0,#22d3ee)" aria-label="Teal"></button>
+        <button type="button" data-ag-color="rose" style="background:linear-gradient(135deg,#e11d74,#fb7185)" aria-label="Rose"></button>
+        <button type="button" data-ag-color="amber" style="background:linear-gradient(135deg,#ea7a0c,#fbbf24)" aria-label="Amber"></button>
+      </div>
+      <h6 class="fs-sm text-uppercase text-muted ls-wide mb-3">Direction</h6>
+      <div class="ag-option-grid mb-4">
+        <input type="radio" name="agDir" id="agDirLtr" value="ltr" data-ag-dir><label for="agDirLtr"><i class="bi bi-text-left"></i>LTR</label>
+        <input type="radio" name="agDir" id="agDirRtl" value="rtl" data-ag-dir><label for="agDirRtl"><i class="bi bi-text-right"></i>RTL</label>
+      </div>
+      <h6 class="fs-sm text-uppercase text-muted ls-wide mb-3">Sidebar Colour</h6>
+      <div class="ag-chip-grid mb-4">
+        <input type="radio" name="agSideColor" id="agSc1" value="" data-ag-sidebar-color><label for="agSc1"><span class="ag-chip" style="background:#0d1023;color:#fff"></span>Dark</label>
+        <input type="radio" name="agSideColor" id="agSc2" value="light" data-ag-sidebar-color><label for="agSc2"><span class="ag-chip" style="background:#fff;color:#6b7194"></span>Light</label>
+        <input type="radio" name="agSideColor" id="agSc3" value="primary" data-ag-sidebar-color><label for="agSc3"><span class="ag-chip" style="background:var(--ag-primary);color:#fff"></span>Primary</label>
+        <input type="radio" name="agSideColor" id="agSc4" value="aurora" data-ag-sidebar-color><label for="agSc4"><span class="ag-chip" style="background:linear-gradient(185deg,#190f5c,#33177e 45%,#0b4e60);color:#fff"></span>Aurora</label>
+      </div>
+      <h6 class="fs-sm text-uppercase text-muted ls-wide mb-3">Header Colour</h6>
+      <div class="ag-chip-grid cols-3 mb-4">
+        <input type="radio" name="agHeader" id="agHc1" value="" data-ag-header><label for="agHc1"><span class="ag-chip" style="background:var(--ag-surface);color:var(--ag-muted)"></span>Default</label>
+        <input type="radio" name="agHeader" id="agHc2" value="dark" data-ag-header><label for="agHc2"><span class="ag-chip" style="background:#0d1023;color:#fff"></span>Dark</label>
+        <input type="radio" name="agHeader" id="agHc3" value="primary" data-ag-header><label for="agHc3"><span class="ag-chip" style="background:var(--ag-primary);color:#fff"></span>Primary</label>
+      </div>
+      <h6 class="fs-sm text-uppercase text-muted ls-wide mb-3">Sidebar Layout</h6>
+      <div class="ag-option-grid mb-4">
+        <input type="radio" name="agSide" id="agSideFull" value="full" data-ag-side><label for="agSideFull"><i class="bi bi-layout-sidebar"></i>Default</label>
+        <input type="radio" name="agSide" id="agSideMini" value="mini" data-ag-side><label for="agSideMini"><i class="bi bi-layout-sidebar-inset"></i>Compact</label>
+      </div>
+      <button class="btn btn-light-subtle w-100" data-ag-reset><i class="bi bi-arrow-counterclockwise"></i> Reset to default</button>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="agToasts"></div>
+  <button class="ag-to-top" type="button" data-ag-to-top aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  <!-- Vendor JS -->
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/js/charts.js"></script>
+  <!-- Agentra core -->
+  <script src="assets/js/app.js"></script>
+</body>
+
+<!-- Mirrored from https://agentra-ten-omega.vercel.app/index.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 07:55:52 GMT -->
+</html>
